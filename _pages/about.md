@@ -29,6 +29,8 @@ Curriculum vitae of Haotian Lu can be found here: [CV_Haotian_LU](../assets/CV.p
 
 [Jun. 2026] 💼 Haotian started a summer internship at **Intel Corporation** (Santa Clara, CA) as a Graduate Technical Intern, building agents for PPA optimization in physical design and design automation!
 
+[Jun. 2025] 🏆 Haotian was selected as a **DAC Young Fellow** at the Design Automation Conference (DAC 2025)!
+
 [Sep. 2024] 🎉 Our work ***The Unlikely Hero: Nonidealities in Analog Photonic Neural Networks as Built-in Adversarial Defenders*** is accepted by ACM/IEEE ASPDAC 2025! [[preprint]](https://arxiv.org/abs/2410.01289), [[Codes]](https://github.com/ScopeX-ASU/Unlikely_Hero)
 
 [Jun. 2024] 🎉 Our work ***DOCTOR: Dynamic On-Chip Temporal Variation Remediation Toward Self-Corrected Photonic Tensor Accelerators*** is published on IEEE Journal of Lightwave technology (JLT)! [[paper]](https://ieeexplore.ieee.org/abstract/document/10547367), [[Codes]](https://github.com/ScopeX-ASU/DOCTOR)
