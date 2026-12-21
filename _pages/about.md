@@ -6,9 +6,9 @@ redirect_from:
   - /about/
   - /about.html
 ---
-Haotian Lu is a First-year Ph.D. student in Department of ECE, Universcity of California at Riverside, under the supervision of [Prof. Sheldon X.-D. Tan](https://vsclab.ece.ucr.edu/people/sheldon-tan). 
+Haotian Lu is a third-year Ph.D. candidate in Department of ECE, Universcity of California at Riverside, under the supervision of [Prof. Sheldon X.-D. Tan](https://vsclab.ece.ucr.edu/people/sheldon-tan). 
 Haotian's research interests include Electronic Design Automation and Computer-aided Design. 
-He is currently focusing on Machine Learning-enabled VLSI Reliability Analysis.
+He is currently focusing on multi-physics reliability analysis and reliability-aware design for advanced VLSI, advanced packaging and 3D ICs, leveraging efficient numerical solvers, machine learning and LLM-based agentic workflows.
 
 Background
 ==========
@@ -20,6 +20,12 @@ Curriculum vitae of Haotian Lu can be found here: [CV_Haotian_LU](../assets/CV.p
 # News
 
 *Coming Soon......*
+
+[Nov. 2026] Our work *A Full-Chip Temperature-Aware Multiphysics Framework for Electromigration, Thermomigration, and IR-Drop Analysis* is published in IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)! [[paper]](https://doi.org/10.1109/TCAD.2026.3749121)
+
+[Aug. 2026] Our work *WarPGNN: A Parametric Thermal Warpage Analysis Framework with Physics-aware Graph Neural Network* is published in IEEE/ACM ISLPED 2026! [[paper]](https://dl.acm.org/doi/10.1145/3816440.3818575)
+
+[Jul. 2026] Our work *STELLAR-3D: A Structured Thermal- and Warpage-aware LLM-aided Floorplanning Framework for 3D ICs* is published in IEEE ICLAD 2026! [[paper]](https://ieeexplore.ieee.org/abstract/document/11768204)
 
 [Sep. 2024] Our work *The Unlikely Hero: Nonidealities in Analog Photonic Neural Networks as Built-in Adversarial Defenders* is accepted by ACM/IEEE ASPDAC 2025! [[preprint]](https://arxiv.org/abs/2410.01289), [[Codes]](https://github.com/ScopeX-ASU/Unlikely_Hero)
 
