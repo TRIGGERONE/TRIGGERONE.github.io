@@ -21,16 +21,18 @@ Curriculum vitae of Haotian Lu can be found here: [CV_Haotian_LU](../assets/CV.p
 
 *Coming Soon......*
 
-[Nov. 2026] Our work *A Full-Chip Temperature-Aware Multiphysics Framework for Electromigration, Thermomigration, and IR-Drop Analysis* is published in IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)! [[paper]](https://doi.org/10.1109/TCAD.2026.3749121)
+[Nov. 2026] 🎉 Our work ***A Full-Chip Temperature-Aware Multiphysics Framework for Electromigration, Thermomigration, and IR-Drop Analysis*** is published in IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)! [[paper]](https://doi.org/10.1109/TCAD.2026.3749121)
 
-[Aug. 2026] Our work *WarPGNN: A Parametric Thermal Warpage Analysis Framework with Physics-aware Graph Neural Network* is published in IEEE/ACM ISLPED 2026! [[paper]](https://dl.acm.org/doi/10.1145/3816440.3818575)
+[Aug. 2026] 🎉 Our work ***WarPGNN: A Parametric Thermal Warpage Analysis Framework with Physics-aware Graph Neural Network*** is published in IEEE/ACM ISLPED 2026! [[paper]](https://dl.acm.org/doi/10.1145/3816440.3818575)
 
-[Jul. 2026] Our work *STELLAR-3D: A Structured Thermal- and Warpage-aware LLM-aided Floorplanning Framework for 3D ICs* is published in IEEE ICLAD 2026! [[paper]](https://ieeexplore.ieee.org/abstract/document/11768204)
+[Jul. 2026] 🎉 Our work ***STELLAR-3D: A Structured Thermal- and Warpage-aware LLM-aided Floorplanning Framework for 3D ICs*** is published in IEEE ICLAD 2026! [[paper]](https://ieeexplore.ieee.org/abstract/document/11768204)
 
-[Sep. 2024] Our work *The Unlikely Hero: Nonidealities in Analog Photonic Neural Networks as Built-in Adversarial Defenders* is accepted by ACM/IEEE ASPDAC 2025! [[preprint]](https://arxiv.org/abs/2410.01289), [[Codes]](https://github.com/ScopeX-ASU/Unlikely_Hero)
+[Jun. 2026] 💼 Haotian started a summer internship at **Intel Corporation** (Santa Clara, CA) as a Graduate Technical Intern, building agents for PPA optimization in physical design and design automation!
 
-[Jun. 2024] Our work *DOCTOR: Dynamic On-Chip Temporal Variation Remediation Toward Self-Corrected Photonic Tensor Accelerators* is published on IEEE Journal of Lightwave technology (JLT)! [[paper]](https://ieeexplore.ieee.org/abstract/document/10547367), [[Codes]](https://github.com/ScopeX-ASU/DOCTOR)
+[Sep. 2024] 🎉 Our work ***The Unlikely Hero: Nonidealities in Analog Photonic Neural Networks as Built-in Adversarial Defenders*** is accepted by ACM/IEEE ASPDAC 2025! [[preprint]](https://arxiv.org/abs/2410.01289), [[Codes]](https://github.com/ScopeX-ASU/Unlikely_Hero)
 
-[Aug. 2023] Our work *Investigating on sensing mechanism of MoS2-FET biosensors in response to proteins* is published on Nanotechnology! [[paper]](https://iopscience.iop.org/article/10.1088/1361-6528/aceb6a/meta)
+[Jun. 2024] 🎉 Our work ***DOCTOR: Dynamic On-Chip Temporal Variation Remediation Toward Self-Corrected Photonic Tensor Accelerators*** is published on IEEE Journal of Lightwave technology (JLT)! [[paper]](https://ieeexplore.ieee.org/abstract/document/10547367), [[Codes]](https://github.com/ScopeX-ASU/DOCTOR)
 
-[Apr. 2023] Our work *Energy-efficient NTT Design with One-bank SRAM and 2-D PE Array* is published on IEEE DATE 2023! [[paper]](https://ieeexplore.ieee.org/abstract/document/10137059/metrics#metrics)
+[Aug. 2023] 🎉 Our work ***Investigating on sensing mechanism of MoS2-FET biosensors in response to proteins*** is published on Nanotechnology! [[paper]](https://iopscience.iop.org/article/10.1088/1361-6528/aceb6a/meta)
+
+[Apr. 2023] 🎉 Our work ***Energy-efficient NTT Design with One-bank SRAM and 2-D PE Array*** is published on IEEE DATE 2023! [[paper]](https://ieeexplore.ieee.org/abstract/document/10137059/metrics#metrics)
