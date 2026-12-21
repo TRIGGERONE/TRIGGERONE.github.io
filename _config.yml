@@ -21,9 +21,9 @@ repository               : "TRIGGERONE/TRIGGERONE.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "avatar.jpg"
   name             : "Haotian Lu"
-  bio              : "Ph.D. student in Department of ECE, UC Riverside"
+  bio              : "Ph.D. candidate in Department of ECE, UC Riverside"
   employer         : "UC, Riverside"
   uri              : "TRIGGERONE.github.io"
   email            : "hlu123@ucr.edu" 
